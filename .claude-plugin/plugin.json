@@ -140,10 +140,6 @@
         "./tools/video/remotion-render/SKILL.md",
         "./tools/video/runway/SKILL.md",
         "./tools/video/seedance/SKILL.md",
-        "./tools/video/video-enhancement/SKILL.md",
-        "./ui/agent-ui/SKILL.md",
-        "./ui/chat-ui/SKILL.md",
-        "./ui/tools-ui/SKILL.md",
-        "./ui/widgets-ui/SKILL.md"
+        "./tools/video/video-enhancement/SKILL.md"
     ]
 }
