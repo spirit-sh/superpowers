@@ -11,7 +11,7 @@ Skills follow ASD-STE100 style: one instruction per sentence, exact commands, ex
 | All skills | `npx skills add spirit-sh/superpowers` |
 | One skill | `npx skills add spirit-sh/superpowers@<skill>` |
 | Claude Code plugin | `/plugin marketplace add spirit-sh/superpowers` then `/plugin install superpowers@spirit-sh-superpowers` |
-| Manual | `cp -r tools/* ui/* sdk/* guides/* ~/.claude/skills/` |
+| Manual | `cp -r tools/* sdk/* guides/* ~/.claude/skills/` |
 
 ## Requirements
 
@@ -25,7 +25,6 @@ Skills follow ASD-STE100 style: one instruction per sentence, exact commands, ex
 |---|---|
 | `tools/` | One skill per capability or model family: image, video, audio, 3D, LLM, search, social, utilities |
 | `sdk/` | JavaScript and Python SDKs, app building |
-| `ui/` | Agent, chat, tool and widget UI components |
 | `guides/` | Workflows: design, video, writing, social, product, prompting |
 
 ## Docs
